@@ -84,7 +84,6 @@ langchain-core==0.3.84
 langchain-google-genai==2.1.12
 langchain-protocol==0.0.12
 langchain-text-splitters==0.3.11
-langchainplus-sdk==0.0.20
 langgraph-checkpoint==4.0.3
 langgraph-sdk==0.3.13
 langsmith==0.8.0
@@ -104,21 +103,6 @@ mypy_extensions==1.1.0
 networkx==3.4.2
 numexpr==2.14.1
 numpy==1.26.4
-nvidia-cublas==13.1.0.3
-nvidia-cuda-cupti==13.0.85
-nvidia-cuda-nvrtc==13.0.88
-nvidia-cuda-runtime==13.0.96
-nvidia-cudnn-cu13==9.19.0.56
-nvidia-cufft==12.0.0.61
-nvidia-cufile==1.15.1.6
-nvidia-curand==10.4.0.35
-nvidia-cusolver==12.0.4.66
-nvidia-cusparse==12.6.3.3
-nvidia-cusparselt-cu13==0.8.0
-nvidia-nccl-cu13==2.28.9
-nvidia-nvjitlink==13.0.88
-nvidia-nvshmem-cu13==3.4.5
-nvidia-nvtx==13.0.85
 openai==2.32.0
 openapi-schema-pydantic==1.2.4
 opencv-contrib-python==4.10.0.84
@@ -198,7 +182,6 @@ tomlkit==0.14.0
 torch==2.11.0
 tqdm==4.67.3
 transformers==4.57.6
-triton==3.6.0
 typer==0.24.2
 typing-inspect==0.9.0
 typing-inspection==0.4.2
