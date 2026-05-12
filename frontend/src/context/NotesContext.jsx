@@ -54,13 +54,22 @@ export function NotesProvider({ children }) {
     refreshNotes();
   }, [refreshNotes]);
 
-  const setActiveNote = (note) =>
-    dispatch({ type: "SET_ACTIVE", payload: note });
-  const updateNote = (note) => dispatch({ type: "UPDATE_NOTE", payload: note });
-  const setProcessing = (value) =>
-    dispatch({ type: "SET_PROCESSING", payload: value });
-  const setProcessingStep = (value) =>
-    dispatch({ type: "SET_PROCESSING_STEP", payload: value });
+  const setActiveNote = useCallback(
+    (note) => dispatch({ type: "SET_ACTIVE", payload: note }),
+    []
+  );
+  const updateNote = useCallback(
+    (note) => dispatch({ type: "UPDATE_NOTE", payload: note }),
+    []
+  );
+  const setProcessing = useCallback(
+    (value) => dispatch({ type: "SET_PROCESSING", payload: value }),
+    []
+  );
+  const setProcessingStep = useCallback(
+    (value) => dispatch({ type: "SET_PROCESSING_STEP", payload: value }),
+    []
+  );
 
   return (
     <NotesContext.Provider
